@@ -1,0 +1,294 @@
+/* ===== Couleurs du site (à changer ici pour tout le site) ===== */
+:root {
+  --accent: #4f46e5;        /* violet-bleu */
+  --accent-clair: #eef2ff;  /* fond des étiquettes */
+  --fond-section: #f6f7fb;  /* fond gris très clair */
+  --texte: #1f2937;
+}
+
+/* ===== Style général ===== */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 56px; /* hauteur de la barre de navigation */
+}
+
+body {
+  padding-top: 56px;
+  font-family: "Poppins", system-ui, sans-serif;
+  color: var(--texte);
+}
+
+/* ===== Barre de navigation ===== */
+.navbar-brand {
+  font-weight: 700;
+}
+
+/* ===== En-tête de chaque page ===== */
+.hero {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #1e1b4b, var(--accent));
+  color: #fff;
+}
+
+.hero .lead {
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 2rem;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 80px 0;
+}
+
+.section.bg-light {
+  background-color: var(--fond-section) !important;
+}
+
+.titre-section {
+  font-weight: 700;
+  margin-bottom: 2.5rem;
+}
+
+/* Petit trait de couleur sous chaque titre */
+.titre-section::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background-color: var(--accent);
+}
+
+/* ===== Page principale (accueil plein écran, sans barre de menu) ===== */
+.page-accueil {
+  padding-top: 0;
+}
+
+.accueil {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 0;
+  background: linear-gradient(135deg, #1e1b4b, var(--accent));
+}
+
+/* Encadré blanc : texte à gauche, photo à droite */
+.encadre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 40px;
+  border-radius: 20px;
+  background-color: #fff;
+}
+
+.encadre .avatar {
+  flex-shrink: 0;
+  border-color: var(--accent-clair);
+  background-color: var(--accent-clair);
+}
+
+.encadre-nom {
+  margin: 0 0 6px;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.encadre-titre {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+/* Liste des contacts, avec un tiret devant chaque ligne */
+.liste-contact {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.liste-contact li {
+  margin-bottom: 6px;
+}
+
+.liste-contact li::before {
+  content: "– ";
+}
+
+.liste-contact a,
+.liste-contact a:hover,
+.liste-contact a:focus {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* Sur téléphone : photo au-dessus du texte */
+@media (max-width: 576px) {
+  .encadre {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+}
+
+/* Les trois boutons sous l'encadré */
+.boutons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.bouton,
+.bouton:hover,
+.bouton:focus,
+.bouton:active {
+  /* Bouton carré, texte centré */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 160px;
+  border: none;
+  border-radius: 16px;
+  background-color: #fff;
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: none;
+}
+
+/* ===== Avatar (rond pour ta photo) ===== */
+.avatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.6);
+  background-color: #fff;
+  color: var(--accent);
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Quand tu mets ta vraie photo dans le rond */
+.photo-avatar {
+  display: block;
+  object-fit: cover;
+}
+
+/* Ma photo de la page principale (l'image elle-même est dans css/photo.css) */
+.photo-moi {
+  flex-shrink: 0;
+  width: 300px;
+  aspect-ratio: 4 / 3;
+  border-radius: 16px;
+}
+
+/* ===== Cartes (les cases) ===== */
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* Carte mise en avant (études actuelles) */
+.carte-accent {
+  border-left: 6px solid var(--accent) !important;
+}
+
+/* Étiquettes (Unreal Engine, C++…) */
+.tag {
+  background-color: var(--accent-clair);
+  color: var(--accent);
+  font-weight: 500;
+}
+
+/* ===== Photos ===== */
+/* Case en attendant la vraie photo */
+.photo-vide {
+  background-color: #e5e7eb;
+  color: #6b7280;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dans une carte, la carte arrondit déjà les coins */
+.card .photo-vide {
+  border-radius: 0;
+}
+
+/* Vraie photo : remplit sa case sans se déformer */
+.photo {
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.card .photo {
+  border-radius: 0;
+}
+
+/* ===== Boutons ===== */
+.btn {
+  border-radius: 50px;
+  padding: 0.6rem 1.5rem;
+  font-weight: 500;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--accent);
+  --bs-btn-border-color: var(--accent);
+}
+
+/* ===== Aucun effet au survol ni au clic, aucune ombre ===== */
+.btn,
+.btn:hover,
+.btn:focus,
+.btn:focus-visible,
+.btn:active {
+  color: var(--bs-btn-color) !important;
+  background-color: var(--bs-btn-bg) !important;
+  border-color: var(--bs-btn-border-color) !important;
+  box-shadow: none !important;
+  transition: none;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--bs-navbar-color);
+}
+
+.navbar .nav-link.active:hover,
+.navbar .nav-link.active:focus {
+  color: var(--bs-navbar-active-color);
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: var(--bs-navbar-brand-color);
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
