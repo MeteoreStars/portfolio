@@ -334,3 +334,56 @@ body {
 .navbar-toggler:focus {
   box-shadow: none;
 }
+
+/* ===== Bouton mode sombre (dans la barre de navigation) ===== */
+#bouton-theme {
+  padding: 0.3rem 1rem;
+  font-size: 0.9rem;
+}
+
+/* ===== Mode sombre : activé par le bouton (classe "sombre" sur le body) ===== */
+body.sombre {
+  --texte: #e5e7eb;
+  --fond-section: #111827;
+  --accent-clair: #312e81;
+  --bs-body-bg: #0b1020;
+  --bs-body-color: #e5e7eb;
+  --bs-border-color: #374151;
+  --bs-secondary-rgb: 156, 163, 175;
+  background-color: #0b1020;
+}
+
+body.sombre .card,
+body.sombre .encadre {
+  background-color: #1f2937;
+  border-color: #374151;
+}
+
+body.sombre .bouton,
+body.sombre .bouton:hover,
+body.sombre .bouton:focus,
+body.sombre .bouton:active {
+  background-color: #1f2937;
+  color: #a5b4fc;
+}
+
+body.sombre .tag,
+body.sombre .liste-contact a,
+body.sombre .liste-liens a {
+  color: #a5b4fc;
+}
+
+body.sombre .encadre-intro,
+body.sombre .liste-liens-titre {
+  color: #9ca3af;
+}
+
+body.sombre .btn-outline-primary {
+  --bs-btn-color: #a5b4fc;
+  --bs-btn-border-color: #a5b4fc;
+}
+
+body.sombre .form-control {
+  background-color: #111827;
+  color: #e5e7eb;
+}
