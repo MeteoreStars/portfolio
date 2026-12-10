@@ -6,19 +6,43 @@
   <title>Portfolio – Charli Corporon</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <link rel="stylesheet" href="css/photo.css">
 </head>
-<body class="page-accueil">
+<body>
+
+  <!-- ===== Barre de navigation (la même sur chaque page) ===== -->
+  <header>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Charli Corporon</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="presentation.html">Présentation</a></li>
+            <li class="nav-item"><a class="nav-link" href="projets.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="loisirs.html">Loisirs</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
   <!-- ===== Page principale ===== -->
   <main class="accueil">
     <div class="container">
 
-      <!-- Encadré : nom et contacts à gauche, photo à droite -->
-      <div class="encadre">
+      <!-- Encadré : nom, courte présentation et contacts à gauche, photo à droite -->
+      <section class="encadre">
         <div class="encadre-texte">
           <h1 class="encadre-nom">Charli Corporon</h1>
+          <p class="encadre-intro">
+            19 ans, franco-chinois. Je crée des jeux vidéo, je joue du piano et je dessine.
+          </p>
           <p class="encadre-titre">Contact :</p>
           <ul class="liste-contact">
             <li><a href="mailto:corporoncharli@yahoo.com">corporoncharli@yahoo.com</a></li>
@@ -28,17 +52,23 @@
 
         <!-- Ma photo -->
         <div class="photo-moi" role="img" aria-label="Photo de Charli Corporon"></div>
-      </div>
+      </section>
 
-      <!-- Trois boutons carrés vers les autres pages -->
-      <div class="boutons">
+      <!-- Boutons carrés vers les autres pages -->
+      <nav class="boutons" aria-label="Pages du portfolio">
         <a href="presentation.html" class="bouton">Présentation</a>
         <a href="projets.html" class="bouton">Projets</a>
         <a href="loisirs.html" class="bouton">Loisirs</a>
-      </div>
+      </nav>
 
     </div>
   </main>
 
+  <footer class="bg-dark text-white-50 text-center py-3">
+    <small>© 2026 Charli Corporon</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

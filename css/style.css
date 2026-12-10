@@ -60,13 +60,9 @@ body {
   background-color: var(--accent);
 }
 
-/* ===== Page principale (accueil plein écran, sans barre de menu) ===== */
-.page-accueil {
-  padding-top: 0;
-}
-
+/* ===== Page principale (accueil plein écran, sous la barre de menu) ===== */
 .accueil {
-  min-height: 100vh;
+  min-height: calc(100vh - 56px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -97,6 +93,12 @@ body {
   margin: 0 0 6px;
   font-size: 2.2rem;
   font-weight: 700;
+}
+
+/* Courte présentation sous le nom */
+.encadre-intro {
+  margin: 0 0 16px;
+  color: #4b5563;
 }
 
 .encadre-titre {
