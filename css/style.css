@@ -251,6 +251,41 @@ body {
   --bs-aspect-ratio: 66.6667%;
 }
 
+/* ===== Page Contact ===== */
+/* Champs du formulaire : pas d'ombre, bordure violette quand on écrit */
+.form-control {
+  border-radius: 12px;
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+/* Liste des liens utiles */
+.liste-liens {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.liste-liens li {
+  margin-bottom: 1.2rem;
+}
+
+.liste-liens-titre {
+  display: block;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+.liste-liens a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
+  word-break: break-word;
+}
+
 /* ===== Boutons ===== */
 .btn {
   border-radius: 50px;
